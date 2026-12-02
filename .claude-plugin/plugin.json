@@ -1,0 +1,10 @@
+{
+  "name": "d365fo-performance-analyzer",
+  "description": "An AI skill that explains why a Dynamics 365 Finance and Supply Chain Management process, form, batch job or integration is slow, from telemetry exports, traces, SQL and batch history, and tells growth apart from a real slowdown.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Nurlin Aberra"
+  },
+  "license": "MIT",
+  "keywords": ["dynamics-365", "finance-and-operations", "d365fo", "performance", "application-insights", "telemetry"]
+}

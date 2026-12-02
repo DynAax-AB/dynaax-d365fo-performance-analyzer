@@ -1,0 +1,56 @@
+name: Wrong or weak analysis
+description: The skill missed a finding, blamed the wrong thing, or the script got a number wrong.
+title: "[Analysis] "
+labels: ["answer-quality"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the analysis more accurate.
+        **Please don't paste customer data, user names, environment names or secrets.** Made-up rows that show the problem are best.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong?
+      options:
+        - It missed a finding
+        - It called growth a slowdown, or the other way round
+        - It stated a cause as fact without evidence
+        - The script read the wrong column or got a number wrong
+        - The recommendation is wrong or unsafe
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: The evidence
+      description: The column names and a few made-up rows, or a description of the trace or report.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What did the analysis say?
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it have said?
+      description: Link to Microsoft Learn if you can.
+  - type: input
+    id: version
+    attributes:
+      label: F&O version
+      placeholder: "10.0.45"
+  - type: dropdown
+    id: assistant
+    attributes:
+      label: Which assistant?
+      options:
+        - Claude (web or desktop)
+        - Claude Code
+        - Copilot Studio
+        - Other

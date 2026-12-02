@@ -1,0 +1,25 @@
+timestamp,environment,jobDescription,className,company,durationMs,recordsProcessed,result,throttled,retries
+2026-10-20T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1338045,4389,Success,false,0
+2026-10-21T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1419619,4586,Success,false,0
+2026-10-22T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1500457,4792,Success,false,0
+2026-10-23T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1531077,5007,Success,false,0
+2026-10-24T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1652788,5232,Success,false,0
+2026-10-25T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1670209,5467,Success,false,0
+2026-10-26T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1805860,5713,Success,false,0
+2026-10-27T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1851133,5970,Success,false,0
+2026-10-28T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,1967214,6238,Success,false,0
+2026-10-29T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,2004268,6518,Success,false,0
+2026-10-30T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,2084917,6811,Success,false,0
+2026-10-31T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,2242501,7117,Success,false,0
+2026-11-01T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,2340338,7437,Success,false,0
+2026-11-02T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,2393634,7771,Success,false,0
+2026-11-03T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,2526010,8120,Success,false,0
+2026-11-04T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,2603120,8485,Success,false,0
+2026-11-05T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,5253867,8866,Success,true,2
+2026-11-06T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,5490468,9264,Success,true,2
+2026-11-07T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,5688515,9680,Success,true,5
+2026-11-08T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,5987428,10115,Success,true,5
+2026-11-09T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,6226905,10570,Success,true,5
+2026-11-10T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,6542255,11045,Success,true,5
+2026-11-11T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,6805631,11542,Success,true,4
+2026-11-12T01:00:00Z,PROD,Invoice sales orders - nightly,SalesFormLetter_Invoice,USMF,7096490,12061,Success,true,3

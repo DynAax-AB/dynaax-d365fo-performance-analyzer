@@ -1,0 +1,14 @@
+{
+  "name": "d365fo-performance-analyzer",
+  "description": "Free AI performance analysis for Dynamics 365 F&O telemetry and traces.",
+  "owner": {
+    "name": "Nurlin Aberra"
+  },
+  "plugins": [
+    {
+      "name": "d365fo-performance-analyzer",
+      "source": "./",
+      "description": "Profiles F&O telemetry, tells growth from slowdown, finds the change date and ranks hypotheses with what to capture next."
+    }
+  ]
+}

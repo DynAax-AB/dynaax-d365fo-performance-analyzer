@@ -1,0 +1,30 @@
+name: Idea for a pattern or check
+description: A performance pattern, evidence source or script check that's missing here.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: One sentence, for example "Flag runs that waited more than 10 minutes before they started".
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: What it would have caught or explained in a real investigation.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What the evidence looks like
+      description: The column names or a few made-up rows. Never paste customer data.
+      render: text
+  - type: input
+    id: source
+    attributes:
+      label: Microsoft Learn link
+      description: If there's an official page about it.
